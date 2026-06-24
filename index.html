@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo list app</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <!-- HEADER -->
+        <div class="header">
+            <h1>My To DO List</h1>
+            <p>Add, manage and complete your tasks</p>
+        </div>
+
+        <!-- INPUT -->
+        <div class="input-section">
+            <input type="text" placeholder="Enter  your task...">
+            <button>+ Add Task</button>
+        </div>
+
+        <!-- FILTER -->
+        <div class="filter">
+
+            <div class="filter-section">
+                <div class="filter-left">
+                    <button class="filter-btn" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="pending">Pending</button>
+                    <button class="filter-btn" data-filter="completed">Completed</button>
+                </div>
+
+                <div class="filter-right">
+                    <button class="clear-btn">
+                        Clear completed
+                        <svg fill="currentColor" height="18px" viewBox="0 -960 960 960" width="18px">
+                            <path
+                                d="M312-144q-29.7 0-50.85-21.15Q240-186.3 240-216v-480h-48v-72h192v-48h192v48h192v72h-48v479.57Q720-186 698.85-165T648-144H312Z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- TASK LIST -->
+            <div class="task-list">
+
+                <!-- TASK 1 -->
+                <div class="task-item">
+                    <div class="left-section">
+                        <input type="checkbox">
+                        <div class="text-content">
+                            <h4>Learn HTML</h4>
+                            
+                        </div>
+                    </div>
+
+                    <div class="right-section">
+                        <span class="status pending">Pending</span>
+                        <button class="delete-btn">
+                            <svg fill="currentColor" height="18px" viewBox="0 -960 960 960" width="18px">
+                                <path
+                                    d="M312-144q-29.7 0-50.85-21.15Q240-186.3 240-216v-480h-48v-72h192v-48h192v48h192v72h-48v479.57Q720-186 698.85-165T648-144H312Z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TASK 2 -->
+                <div class="task-item">
+                    <div class="left-section">
+                        <input type="checkbox" checked>
+                        <div class="text-content">
+                            <h4>Learn CSS</h4>
+                            
+                        </div>
+                    </div>
+
+                    <div class="right-section">
+                        <span class="status completed">Completed</span>
+                        <button class="delete-btn">
+                            <svg fill="currentColor" height="18px" viewBox="0 -960 960 960" width="18px">
+                                <path
+                                    d="M312-144q-29.7 0-50.85-21.15Q240-186.3 240-216v-480h-48v-72h192v-48h192v48h192v72h-48v479.57Q720-186 698.85-165T648-144H312Z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TASK 3 -->
+                <div class="task-item">
+                    <div class="left-section">
+                        <input type="checkbox">
+                        <div class="text-content">
+                            <h4>Learn JavaScript</h4>
+                        
+                        </div>
+                    </div>
+
+                    <div class="right-section">
+                        <span class="status pending">Pending</span>
+                        <button class="delete-btn">
+                            <svg fill="currentColor" height="18px" viewBox="0 -960 960 960" width="18px">
+                                <path
+                                    d="M312-144q-29.7 0-50.85-21.15Q240-186.3 240-216v-480h-48v-72h192v-48h192v48h192v72h-48v479.57Q720-186 698.85-165T648-144H312Z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- FOOTER -->
+            <div class="footer">
+                <span>Total tasks: <span id="total">0</span></span>
+                <span>Completed: <span id="completed">0</span></span>
+                <span>Pending: <span id="pending">0</span></span>
+            </div>
+
+        </div>
+
+    </div>
+    <script src="todo.js"></script>
+</body>
+
+</html>
